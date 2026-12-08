@@ -10,7 +10,7 @@ readme = "README.md"
 repository = "https://github.com/vasarhelyi/aqstat"
 keywords = ["air quality", "air pollution", "sensor.community", "luftdaten.info"]
 
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "asks>=2.4.12",
     "click>=8.4.1",
