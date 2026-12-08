@@ -37,11 +37,11 @@ def start(verbose=False):
        you have to create metadata .json files for all the devices you
        want to analyze. An example on how a metadata .json file should look
        (one file for each device involved in the analysis) is found in
-       aqstat\doc\examples\metadata.json
+       aqstat/doc/examples/metadata.json
 
        Hint: to get started, download some .csv files based on your known
        sensor IDs and run the script
-       aqstat\scripts\convert_luftdaten_csv_to_metadata_json.py
+       aqstat/scripts/convert_luftdaten_csv_to_metadata_json.py
        to generate initial .json files for you. Then, supplement them manually
        with proper names and further descriptors for your own convenience.
 
